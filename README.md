@@ -28,19 +28,21 @@ PAC-XON is a reimplementation of the classic arcade game where you control Pacma
 - In-game restart and menu buttons
 - Background music and sound effects
 - Progress tracking and score system
+- Game event logging to `gamelog.txt`
 
 ## Screenshots
 
 ![Menu](https://raw.githubusercontent.com/mk-forge/pac-xon/main/Screenshots/menu.png)
 ![Game](https://raw.githubusercontent.com/mk-forge/pac-xon/main/Screenshots/game.png)
 ![Win](https://raw.githubusercontent.com/mk-forge/pac-xon/main/Screenshots/win.png)
-![Log](https://raw.githubusercontent.com/mk-forge/pac-xon/main/Screenshots/log.png)
+![Lose](https://raw.githubusercontent.com/mk-forge/pac-xon/main/Screenshots/lose.png)
 
 ## Installation
 
 ### Prerequisites
 
-- Java 21 or higher
+> [!IMPORTANT]
+> Requires [Java 17 or higher](https://www.oracle.com/java/technologies/downloads/) to be installed.
 
 ### Option 1: Download pre-built JAR
 
